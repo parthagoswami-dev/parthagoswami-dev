@@ -1,3 +1,4 @@
+![Partha's Banner](banner.png)
 # Hi, I'm Partha 👋
 
 **Full-Stack PHP & Web Developer** specializing in building, scaling, and maintaining custom web applications and e-commerce platforms.
