@@ -3,13 +3,13 @@
 
 **Full-Stack PHP & Web Developer** specializing in building, scaling, and maintaining custom web applications and e-commerce platforms.
 
-I spend most of my time working across PHP ecosystems, custom WordPress, Laravel, Opencart development, and Linux server environments—and lately, I've been exploring practical **AI, RAG workflows, and Vector Database** integrations for e-commerce.
+I spend most of my time working across PHP ecosystems, custom WordPress, Laravel, OpenCart development, and Linux server environments—and lately, I've been exploring practical **AI, RAG workflows, and Vector Database** integrations for e-commerce.
 
 ---
 
 ### 🛠️ Tech Stack
 
-**PHP & E-Commerce**
+**PHP, Laravel & WordPress**
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
