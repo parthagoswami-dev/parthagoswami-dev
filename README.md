@@ -45,3 +45,4 @@ I spend most of my time working across PHP ecosystems, custom WordPress, Laravel
 
 - **LinkedIn:** https://www.linkedin.com/in/partha-goswami-26843590
 - **Email:** partha.goswami07@gmail.com
+- **Phone:** [+91 8116431864](tel:+918116431864)
